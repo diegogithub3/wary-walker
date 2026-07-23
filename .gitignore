@@ -1,0 +1,28 @@
+# Bytecode / caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+
+# Herramientas y editores
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Salidas generadas (gifs, mapas de prueba subidos manualmente, etc.)
+assets/*.gif
+!assets/.gitkeep
