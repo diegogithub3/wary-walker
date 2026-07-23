@@ -1,4 +1,4 @@
-# WaryWalker — Explorador Inteligente de Entornos Dinámicos mediante DFS
+# WaryWalker - Explorador Inteligente de Entornos Dinámicos mediante DFS
 
 Agente inteligente que explora un entorno representado como un grafo
 utilizando **Depth First Search (DFS)**, recolecta objetos que aparecen
