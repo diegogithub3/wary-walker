@@ -1,15 +1,11 @@
-# WaryWalker — Explorador Inteligente de Entornos Dinámicos mediante DFS
+# WaryWalker - Explorador Inteligente de Entornos Dinámicos mediante DFS
 
 Agente inteligente que explora un entorno representado como un grafo
 utilizando **Depth First Search (DFS)**, recolecta objetos que aparecen
 dinámicamente y, una vez confirmado que el entorno es estable (o al
 llenar su capacidad), se dirige a la salida.
 
-> Este proyecto fue originalmente desarrollado como notebook de
-> **Google Colab** y fue reestructurado en un proyecto Python modular
-> para poder ejecutarse en cualquier IDE (VS Code, PyCharm, terminal)
-> y versionarse correctamente en GitHub. Ver
-> [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md) para el detalle de la
+> Ver [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md) para el detalle de la
 > lógica del algoritmo y las decisiones de diseño.
 
 ## Tabla de contenidos
