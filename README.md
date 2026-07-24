@@ -15,7 +15,6 @@ dinámicos. Python + Matplotlib.
 - [Ejecución](#ejecución)
 - [Formato del mapa](#formato-del-mapa)
 - [Pruebas](#pruebas)
-- [Subir el proyecto a GitHub](#subir-el-proyecto-a-github)
 - [Documentación adicional](#documentación-adicional)
 - [Autor](#autor)
 
@@ -23,7 +22,7 @@ dinámicos. Python + Matplotlib.
 
 ```
 wary-walker/
-├── main.py                        # Punto de entrada (CLI)
+├── main.py                         # Punto de entrada (CLI)
 ├── requirements.txt                # Dependencias del proyecto
 ├── .gitignore
 ├── LICENSE
