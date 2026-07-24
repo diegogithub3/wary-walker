@@ -148,27 +148,6 @@ del mapa, la construcción del grafo y el comportamiento del agente:
 pytest
 ```
 
-## Subir el proyecto a GitHub
-
-Desde la raíz del proyecto (`wary-walker/`):
-
-```bash
-git init
-git add .
-git commit -m "Proyecto inicial: explorador DFS en entornos dinámicos"
-git branch -M main
-git remote add origin https://github.com/<tu-usuario>/wary-walker.git
-git push -u origin main
-```
-
-Si ya creaste el repositorio en GitHub con un README o licencia
-inicial, primero sincroniza antes de subir:
-
-```bash
-git pull origin main --allow-unrelated-histories
-git push -u origin main
-```
-
 ## Documentación adicional
 
 - [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md) — lógica del
